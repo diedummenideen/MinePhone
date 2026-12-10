@@ -1,0 +1,62 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# --- MinePhone ---
+# generated per-version Gradle projects (recreate with tools/compile-all.sh)
+ports/
+# built artifacts
+jars/
+*.jar
+*.zip
+# obsolete single-version setup (superseded by ports/)
+/build.gradle
+/settings.gradle
+/libs/
+/start.sh
+# relay runtime data and local build output
+relay/node_modules/
+relay-java/out/
+relay-java/data/
+admin_token.txt
+known_users.json
+numbers.json
+.claude/
+!gradle/wrapper/gradle-wrapper.jar

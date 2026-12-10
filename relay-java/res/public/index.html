@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phone App Store</title><link rel="stylesheet" href="/style.css"></head><body>
+<div class="status"><span id="clock">9:41</span><i></i><span>●●●</span></div>
+<h1>Phone App Store</h1>
+<p class="muted">Apps for the Minecraft phone. Apps are pure data (pages, text, buttons, links) &ndash; no code is ever executed. Every submission is reviewed manually before it is published.</p>
+<h2>Available apps</h2><div id="list" class="muted">Loading…</div>
+<h2>Submit an app</h2>
+<div class="card"><textarea id="json" spellcheck="false"></textarea>
+<button id="check">Validate</button><button id="send">Submit</button><div id="msg" class="msg"></div></div>
+<h2>Format</h2>
+<div class="card"><p>Fields: <code>name</code> (1-20), <code>author</code>, <code>desc</code> (&le;120), <code>color</code> (#RRGGBB), <code>icon</code> (letter, handset, camera, person, gear, clock, mic, speaker, flip, plus, back), <code>version</code> (1-999), <code>start</code> (page name), <code>pages</code> (max 12).</p>
+<p>Pages: <code>title</code> + <code>items</code> (max 40). Item types: <code>heading</code>, <code>text</code>, <code>divider</code>, <code>counter</code>, <code>button</code> (<code>goto</code> = page), <code>link</code> (<code>url</code>, https only; opened in the game only after a confirmation in your browser).</p></div>
+<script src="/clock.js"></script><script src="/app.js"></script></body></html>

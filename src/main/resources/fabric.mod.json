@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "phone",
+	"version": "${version}",
+	"name": "Phone",
+	"description": "A phone for Minecraft: real calls and FaceTime video calls across servers (Simple Voice Chat + relay), app store, browser.",
+	"license": "MIT",
+	"icon": "assets/phone/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.phonemod.PhoneMod"
+		],
+		"voicechat": [
+			"com.phonemod.VoicePlugin"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "${mc_range}",
+		"java": ">=${java_min}",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"voicechat": ">=2.5.0"
+	}
+}

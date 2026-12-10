@@ -1,0 +1,5 @@
+This mod (for Minecraft 1.21 - 1.21.4) bundles the unmodified "MCEF" library (Minecraft Chromium Embedded Framework)
+by CinemaMod as a separate nested jar (META-INF/jars/). MCEF is licensed under the GNU LGPL v2.1 (only).
+Source code and license: https://github.com/CinemaMod/mcef
+You can replace the bundled MCEF by putting another build of MCEF into your mods folder.
+The Chromium runtime itself is downloaded by MCEF on first start.

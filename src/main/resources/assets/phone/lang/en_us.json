@@ -1,0 +1,9 @@
+{
+ "key.phone.open": "Open phone",
+ "key.phone.answer": "Answer call",
+ "key.phone.decline": "Decline / hang up",
+  "key.categories.phone": "Phone",
+  "key.category.phone.main": "Phone",
+ "key.phone.dock": "Show / hide docked phone",
+ "key.phone.mute": "Mute microphone in call"
+}
